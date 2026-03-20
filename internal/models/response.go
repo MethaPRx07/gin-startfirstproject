@@ -1,0 +1,8 @@
+package models
+
+// Response represents a standard API response structure
+type Response struct {
+	Status  int         `json:"status"`
+	Message string      `json:"message"`
+	Data    interface{} `json:"data,omitempty"`
+}
